@@ -1,4 +1,9 @@
-# Vendee Globe Dashboard : Data Visualization Projects
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+# WORKSHOP VENDEE GLOBE: BUILD YOUR ASYNC API & LIVE DASHBOARD - 2025/06/25
 
 In this repository, you will build a real-time dashboard connected to the previous API you have developed.
 
